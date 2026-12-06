@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="#f8f5f1" name="theme-color" />
+  <title>Liso Mágico | Cuidado e praticidade para seus cabelos</title>
+  <meta content="Conheça o Liso Mágico. Escolha seu kit e faça seu pedido com pagamento na entrega."
+    name="description" />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Video.js & Remix Icon -->
+  <link href="https://vjs.zencdn.net/8.23.4/video-js.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ink: #24211f;
+      --muted: #716b66;
+      --cream: #f8f5f1;
+      --white: #fff;
+      --wine: #e69d00;/*6d263f*/
+      --rose: #e69d00;/*#b66e7d*/
+      --line: #e9e1dc;
+      --gold: #c6a36a;
+      --shadow: 0 24px 70px #39251c18;
+      --font-serif: "Cormorant Garamond", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .wrap {
+      width: min(1160px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    /* Topbar */
+    .topbar {
+      background: #30272a;
+      color: #fff;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .topbar b {
+      color: #e8c6c7;
+      font-weight: 700;
+    }
+
+    .topbar i {
+      color: var(--gold);
+      font-size: 14px;
+    }
+
+    /* Header */
+    header {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+      background: #f8f5f1ef;
+      position: relative;
+      z-index: 2;
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 29px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      color: var(--wine);
+    }
+
+    .brand small {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .24em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    .nav {
+      display: flex;
+      gap: 28px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #5e5752;
+    }
+
+    .nav a {
+      transition: color .2s;
+    }
+
+    .nav a:hover {
+      color: var(--wine);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 26px;
+      border-radius: 999px;
+      background: var(--wine);
+      color: #fff;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 24px #6d263f30;
+      transition: transform .2s, background .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: #512033;
+    }
+
+    .btn i {
+      font-size: 1.15em;
+      line-height: 1;
+    }
+
+    .btn.light {
+      background: #fff;
+      color: var(--wine);
+      box-shadow: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 70px;
+      overflow: hidden;
+      background: radial-gradient(circle at 80% 35%, #ead8d4 0, transparent 34%), linear-gradient(120deg, #f8f5f1, #f1e8e3);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--wine);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .eyebrow:before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(46px, 6vw, 78px);
+      font-weight: 600;
+      line-height: .96;
+      letter-spacing: -.03em;
+      margin: 20px 0;
+    }
+
+    h1 em {
+      color: var(--wine);
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    .lead {
+      font-size: 16px;
+      color: #655d58;
+      max-width: 490px;
+      margin-bottom: 28px;
+    }
+
+    .trustline {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      color: #6b625c;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .trustline span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .trustline i {
+      font-size: 1.15rem;
+      color: var(--wine);
+    }
+
+    .hero-art {
+      position: relative;
+      min-height: 510px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-art:before {
+      content: "";
+      position: absolute;
+      width: 78%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #e5d1cb;
+    }
+
+    .hero-art .woman {
+      position: relative;
+      width: 100%;
+      max-height: 550px;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      filter: drop-shadow(0 24px 30px #5c3b3020);
+      border-radius: 50%;
+    }
+
+    .product-float {
+      position: absolute;
+      right: 0;
+      bottom: 8%;
+      width: 150px;
+      padding: 12px;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .product-float img {
+      height: 175px;
+      width: 100%;
+      object-fit: contain;
+    }
+
+    .product-float b {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--wine);
+      margin-top: 4px;
+    }
+
+    /* Sections */
+    .section {
+      padding: 88px 0;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .kicker {
+      font-size: 11px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--rose);
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(34px, 4.2vw, 52px);
+      font-weight: 600;
+      line-height: 1.06;
+      letter-spacing: -.02em;
+      margin: 12px 0;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Benefits */
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .benefit {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: #fff;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .benefit:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 36px #39251c0d;
+    }
+
+    .benefit-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .benefit .num {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 600;
+      color: var(--rose);
+      line-height: 1;
+    }
+
+    .benefit-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: #f8f1ee;
+      color: var(--wine);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .benefit h3 {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+
+    .benefit p {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Split / Product */
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .photo-card {
+      border-radius: 24px;
+      overflow: hidden;
+      background: #e9e0db;
+      box-shadow: var(--shadow);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .copy p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .copy ul {
+      list-style: none;
+      padding: 0;
+      margin: 25px 0;
+    }
+
+    .copy li {
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .copy li i {
+      color: var(--wine);
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Videos */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .video-grid video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      background: #211b1d;
+      border-radius: 18px;
+    }
+
+    /* Security */
+    .security {
+      background: #30272a;
+      color: #fff;
+    }
+
+    .security .section-head p {
+      color: #d4c9c5;
+    }
+
+    .security-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .security-card {
+      border: 1px solid #ffffff26;
+      border-radius: 20px;
+      padding: 28px;
+      background: #ffffff08;
+    }
+
+    .security-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #ffffff14;
+      color: #e8c6c7;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 21px;
+      margin-bottom: 14px;
+    }
+
+    .security-card strong {
+      font-family: var(--font-serif);
+      font-size: 25px;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .security-card p {
+      color: #d4c9c5;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    /* Kits */
+    .kits {
+      background: #f0e8e3;
+    }
+
+    .kit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .kit {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 12px 35px #39251c0b;
+      position: relative;
+    }
+
+    .kit.featured {
+      border: 2px solid var(--wine);
+      transform: translateY(-10px);
+    }
+
+    .tag {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      background: var(--wine);
+      color: #fff;
+      border-radius: 30px;
+      padding: 6px 14px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .kit img {
+      height: 250px;
+      width: 100%;
+      object-fit: contain;
+      margin: 5px auto 15px;
+    }
+
+    .kit h3 {
+      font-family: var(--font-serif);
+      font-size: 27px;
+      font-weight: 600;
+      text-align: center;
+      margin: 0;
+    }
+
+    .kit .sub {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin: 4px 0 12px;
+    }
+
+    .kit .price {
+      font-family: var(--font-serif);
+      font-size: 38px;
+      font-weight: 700;
+      text-align: center;
+      color: var(--wine);
+      margin: 4px 0;
+      line-height: 1.1;
+    }
+
+    .kit .details {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .kit .details i {
+      color: var(--wine);
+      font-size: 14px;
+    }
+
+    .kit .btn {
+      margin-top: auto;
+      width: 100%;
+      font-size: 11px;
+      padding: 15px 12px;
+    }
+
+    .pay-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    /* FAQ */
+    .faq {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    details {
+      border-bottom: 1px solid var(--line);
+      padding: 18px 0;
+    }
+
+    summary {
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary .faq-q {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    summary .faq-q i {
+      color: var(--rose);
+      font-size: 18px;
+    }
+
+    summary:after {
+      content: "+";
+      color: var(--wine);
+      font-size: 22px;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    details[open] summary:after {
+      content: "−";
+    }
+
+    details p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 12px 0 0;
+      padding-left: 28px;
+    }
+
+    /* Footer */
+    footer {
+      background: #211b1d;
+      color: #d8cfcb;
+      padding: 38px 0;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    footer a {
+      text-decoration: underline;
+    }
+
+    .sticky {
+      display: none;
+    }
+
+    /* Video.js theme */
+    .video-grid .video-js.liso-player {
+      width: 100%;
+      aspect-ratio: 16/9;
+      height: auto;
+      min-height: 0;
+      background: #211b1d;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 16px 38px #39251c18;
+      font-family: var(--font-sans);
+    }
+
+    .video-grid .video-js .vjs-control-bar {
+      background: linear-gradient(180deg, #211b1dcc, #211b1df5);
+      height: 3.2em;
+    }
+
+    .video-grid .video-js .vjs-big-play-button {
+      width: 2.5em;
+      height: 2.5em;
+      line-height: 2.35em;
+      border: 1px solid #ffffffb8;
+      border-radius: 50%;
+      background: #6d263fdd;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    .video-grid .video-js:hover .vjs-big-play-button,
+    .video-grid .video-js .vjs-big-play-button:focus {
+      background: #6d263f;
+    }
+
+    .video-grid .video-js .vjs-play-progress,
+    .video-grid .video-js .vjs-volume-level {
+      background: #c6a36a;
+    }
+
+    .video-grid .video-js .vjs-load-progress {
+      background: #ffffff55;
+    }
+
+    .video-grid .video-js .vjs-slider {
+      background: #ffffff40;
+    }
+
+    .video-grid .video-js .vjs-time-control {
+      font-size: 11px;
+      line-height: 3.2em;
+    }
+
+    /* Responsive */
+    @media(max-width:760px) {
+      .wrap {
+        width: min(100% - 30px, 560px);
+      }
+
+      header {
+        height: 64px;
+      }
+
+      .nav {
+        display: none;
+      }
+
+      .header-btn {
+        font-size: 10px;
+        padding: 11px 14px;
+      }
+
+      .hero {
+        padding: 35px 0 48px;
+      }
+
+      .hero-grid,
+      .split {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .hero-grid {
+        text-align: center;
+      }
+
+      .eyebrow {
+        justify-content: center;
+      }
+
+      .lead {
+        font-size: 15px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-art {
+        min-height: 340px;
+        order: -1;
+      }
+
+      .hero-art .woman {
+        max-height: 380px;
+      }
+
+      .product-float {
+        width: 110px;
+        right: 0;
+        bottom: 2%;
+      }
+
+      .product-float img {
+        height: 110px;
+      }
+
+      h1 {
+        font-size: clamp(44px, 12vw, 64px);
+      }
+
+      .trustline {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .section {
+        padding: 62px 0;
+      }
+
+      .benefits,
+      .security-grid,
+      .kit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .benefit {
+        padding: 24px;
+      }
+
+      .split .photo-card {
+        order: -1;
+      }
+
+      .video-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .video-grid .video-js.liso-player {
+        border-radius: 14px;
+      }
+
+      .video-grid .video-js .vjs-big-play-button {
+        font-size: 1.8em;
+      }
+
+      .kit.featured {
+        transform: none;
+      }
+
+      .kit img {
+        height: 220px;
+      }
+
+      .sticky {
+        display: flex;
+        position: fixed;
+        bottom: 12px;
+        left: 12px;
+        right: 12px;
+        z-index: 5;
+        box-shadow: 0 12px 35px #0004;
+      }
+
+      body {
+        padding-bottom: 75px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <i aria-hidden="true" class="ri-hand-coin-line"></i>
+    <span><b>Pagamento na entrega</b> · Frete grátis</span>
+  </div>
+
+  <header class="wrap">
+    <a class="brand" href="#inicio">Liso Mágico<small>beleza com praticidade</small></a>
+    <nav class="nav">
+      <a href="#beneficios">Benefícios</a>
+      <a href="#produto">Conheça</a>
+      <a href="#kits">Kits</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn header-btn" href="#kits">
+      <i aria-hidden="true" class="ri-shopping-bag-3-line"></i>
+      Escolher meu kit
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Sua rotina, mais prática</div>
+          <h1>Seu cabelo com mais <em>leveza e brilho.</em></h1>
+          <p class="lead">Conheça o Liso Mágico: cuidado capilar pensado para ajudar a alinhar os fios, reduzir o frizz
+            e realçar o brilho, sem sair de casa.</p>
+          <a class="btn" href="#kits">
+            Quero conhecer os kits
+            <i aria-hidden="true" class="ri-arrow-right-line"></i>
+          </a>
+          <div class="trustline">
+            <span><i aria-hidden="true" class="ri-hand-coin-line"></i> Pagamento na entrega</span>
+            <span><i aria-hidden="true" class="ri-truck-line"></i> Frete grátis</span>
+            <span><i aria-hidden="true" class="ri-shield-check-line"></i> 7 dias de garantia</span>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <img alt="Mulher com cabelos longos e produto Liso Mágico" class="woman" src="img2.webp" />
+          <div class="product-float">
+            <img alt="Frasco Liso Mágico" src="img1.webp" />
+            <b><i aria-hidden="true" class="ri-sparkling-fill"></i> Liso Mágico</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="beneficios">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker"><i aria-hidden="true" class="ri-sparkling-line"></i> Cuidado que simplifica</div>
+          <h2>Um novo momento para cuidar dos seus fios</h2>
+          <p>Uma proposta prática para incluir o cuidado capilar na sua rotina.</p>
+        </div>
+
+        <div class="benefits">
+          <article class="benefit">
+            <div class="benefit-top">
+              <div class="num">01</div>
+              <span class="benefit-icon"><i aria-hidden="true" class="ri-windy-line"></i></span>
+            </div>
+            <h3>Menos frizz</h3>
+            <p>Ajuda a deixar os fios com aparência mais alinhada e disciplinada.</p>
+          </article>
+
+          <article class="benefit">
+            <div class="benefit-top">
+              <div class="num">02</div>
+              <span class="benefit-icon"><i aria-hidden="true" class="ri-sparkling-2-line"></i></span>
+            </div>
+            <h3>Brilho em destaque</h3>
+            <p>Valorize a aparência dos cabelos com um visual mais luminoso.</p>
+          </article>
+
+          <article class="benefit">
+            <div class="benefit-top">
+              <div class="num">03</div>
+              <span class="benefit-icon"><i aria-hidden="true" class="ri-home-heart-line"></i></span>
+            </div>
+            <h3>Praticidade em casa</h3>
+            <p>Cuide dos seus cabelos sem precisar sair para o salão.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="produto">
+      <div class="wrap split">
+        <div class="photo-card">
+          <img alt="Exemplo visual de transformação dos cabelos" src="img3.webp" />
+        </div>
+
+        <div class="copy">
+          <div class="kicker"><i aria-hidden="true" class="ri-drop-line"></i> Conheça o produto</div>
+          <h2>O cuidado que combina com a sua rotina</h2>
+          <p>O Liso Mágico foi apresentado como uma opção para quem deseja cabelos com aparência mais lisa, menos frizz
+            e brilho de salão.</p>
+          <ul>
+            <li><i aria-hidden="true" class="ri-checkbox-circle-fill"></i> Produto de fabricação nacional</li>
+            <li><i aria-hidden="true" class="ri-checkbox-circle-fill"></i> Pedido realizado diretamente pelo site</li>
+            <li><i aria-hidden="true" class="ri-checkbox-circle-fill"></i> Pagamento somente quando receber</li>
+            <li><i aria-hidden="true" class="ri-checkbox-circle-fill"></i> Frete grátis conforme a oferta</li>
+          </ul>
+          <a class="btn" href="https://entrega.logzz.com.br/pay/memxkkm3e/liso1magico" target="_blank" rel="noopener noreferrer">
+            Fazer meu pedido
+            <i aria-hidden="true" class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:#eee6e1">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker"><i aria-hidden="true" class="ri-play-circle-line"></i> Veja mais</div>
+          <h2>Conheça o processo e o produto</h2>
+          <p>Confira os vídeos apresentados na página do Liso Mágico.</p>
+        </div>
+
+        <div class="video-grid">
+          <!--video class="video-js vjs-big-play-centered vjs-fluid liso-player" controls="" data-setup="{}" playsinline=""
+            preload="metadata">
+            <source src="https://importbrcom.com.br/wp-content/uploads/2026/04/video.mp4" type="video/mp4" />
+          </video-->
+          <video class="video-js vjs-big-play-centered vjs-fluid liso-player" controls="" data-setup="{}" playsinline=""
+            preload="metadata">
+            <source src="https://importbrcom.com.br/wp-content/uploads/2026/04/video-4.mp4" type="video/mp4" />
+          </video>
+          <!--video class="video-js vjs-big-play-centered vjs-fluid liso-player" controls="" data-setup="{}" playsinline=""
+            preload="metadata">
+            <source src="https://importbrcom.com.br/wp-content/uploads/2026/04/video-3.mp4" type="video/mp4" />
+          </video-->
+          <video class="video-js vjs-big-play-centered vjs-fluid liso-player" controls="" data-setup="{}" playsinline=""
+            preload="metadata">
+            <source src="https://importbrcom.com.br/wp-content/uploads/2026/04/%E2%9C%85VALIDADO2.mp4"
+              type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section security">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker" style="color:#e8c6c7"><i aria-hidden="true" class="ri-shield-star-line"></i> Compre com
+            tranquilidade</div>
+          <h2>Você paga quando o pedido chegar</h2>
+          <p>Faça seu pedido online e realize o pagamento no recebimento, conforme as opções disponíveis para sua
+            região.</p>
+        </div>
+
+        <div class="security-grid">
+          <div class="security-card">
+            <span class="security-icon"><i aria-hidden="true" class="ri-shopping-bag-3-line"></i></span>
+            <strong>1. Escolha seu kit</strong>
+            <p>Selecione a quantidade desejada e preencha os dados para entrega.</p>
+          </div>
+
+          <div class="security-card">
+            <span class="security-icon"><i aria-hidden="true" class="ri-home-smile-line"></i></span>
+            <strong>2. Receba em casa</strong>
+            <p>O pedido segue para o endereço informado no momento da compra.</p>
+          </div>
+
+          <div class="security-card">
+            <span class="security-icon"><i aria-hidden="true" class="ri-secure-payment-line"></i></span>
+            <strong>3. Pague na entrega</strong>
+            <p>O pagamento é feito quando receber o produto, conforme as condições informadas no pedido.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section kits" id="kits">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker"><i aria-hidden="true" class="ri-gift-line"></i> Escolha sua opção</div>
+          <h2>Qual kit combina com você?</h2>
+          <p>Selecione seu kit e finalize o pedido com pagamento na entrega.</p>
+        </div>
+
+        <div class="kit-grid">
+          <article class="kit">
+            <img alt="Produto Liso Mágico" src="liso.webp" />
+            <h3>Kit 1 unidade</h3>
+            <div class="sub">Para começar sua experiência</div>
+            <div class="price">R$ 149,00</div>
+            <div class="details"><i aria-hidden="true" class="ri-truck-line"></i> 1 frasco · Frete grátis · Pague na
+              entrega</div>
+            <a class="btn" href="https://entrega.logzz.com.br/pay/memxkkm3e/liso1magico" target="_blank" rel="noopener noreferrer">
+              Escolher 1 unidade
+              <i aria-hidden="true" class="ri-arrow-right-line"></i>
+            </a>
+          </article>
+
+          <article class="kit featured">
+            <div class="tag"><i aria-hidden="true" class="ri-star-fill"></i> Mais unidades</div>
+            <img alt="Produto Liso Mágico" src="liso.webp" />
+            <h3>Kit 2 unidades</h3>
+            <div class="sub">Mais produto para sua rotina</div>
+            <div class="price">R$ 297,00</div>
+            <div class="details"><i aria-hidden="true" class="ri-truck-line"></i> 2 frascos · Frete grátis · Pague na
+              entrega</div>
+            <a class="btn" href="https://entrega.logzz.com.br/pay/memxkkm3e/liso2unidades" target="_blank" rel="noopener noreferrer">
+              Escolher 2 unidades
+              <i aria-hidden="true" class="ri-arrow-right-line"></i>
+            </a>
+          </article>
+
+          <article class="kit">
+            <img alt="Produto Liso Mágico" src="liso.webp" />
+            <h3>Kit 3 unidades</h3>
+            <div class="sub">Opção com três unidades</div>
+            <div class="price">R$ 397,00</div>
+            <div class="details"><i aria-hidden="true" class="ri-truck-line"></i> 3 frascos · Frete grátis · Pague na
+              entrega</div>
+            <a class="btn" href="https://entrega.logzz.com.br/pay/memxkkm3e/liso3unidades" target="_blank" rel="noopener noreferrer">
+              Escolher 3 unidades
+              <i aria-hidden="true" class="ri-arrow-right-line"></i>
+            </a>
+          </article>
+        </div>
+
+        <p class="pay-note">
+          <i aria-hidden="true" class="ri-information-line"></i>
+          Valores e condições exibidos conforme as informações da oferta original. Confirme os detalhes na finalização
+          do pedido.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="duvidas">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker"><i aria-hidden="true" class="ri-question-answer-line"></i> Dúvidas frequentes</div>
+          <h2>Antes de fazer seu pedido</h2>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>
+              <span class="faq-q"><i aria-hidden="true" class="ri-hand-coin-line"></i> Como funciona o pagamento na
+                entrega?</span>
+            </summary>
+            <p>Você faz o pedido pelo site e paga quando o produto chegar ao endereço informado, conforme as opções
+              disponíveis para sua região.</p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="faq-q"><i aria-hidden="true" class="ri-truck-line"></i> O frete é grátis?</span>
+            </summary>
+            <p>A oferta original informa frete grátis. Confira a disponibilidade e as condições para seu CEP durante o
+              pedido.</p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="faq-q"><i aria-hidden="true" class="ri-shopping-bag-3-line"></i> Como escolho meu kit?</span>
+            </summary>
+            <p>Na seção de kits, escolha uma, duas ou três unidades e clique no botão correspondente para abrir a página
+              de pedido.</p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="faq-q"><i aria-hidden="true" class="ri-shield-check-line"></i> Existe garantia?</span>
+            </summary>
+            <p>A oferta original informa garantia de 7 dias. Consulte as condições completas no momento da compra.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Liso Mágico</strong> · Cuidado capilar</p>
+      <p>Consulte as condições do pedido e as políticas aplicáveis antes de finalizar a compra.</p>
+      <p>
+        <a href="https://entrega.logzz.com.br/pay/memxkkm3e/liso1magico">Fazer pedido</a> ·
+        <a href="#inicio">Voltar ao topo <i aria-hidden="true" class="ri-arrow-up-line"></i></a>
+      </p>
+    </div>
+  </footer>
+
+  <a class="btn sticky" href="#kits">
+    Escolher meu kit
+    <i aria-hidden="true" class="ri-arrow-right-line"></i>
+  </a>
+
+  <script src="https://vjs.zencdn.net/8.23.4/video.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('video.video-js').forEach(function (element) {
+        if (!element.classList.contains('vjs-tech') && !element.player) {
+          videojs(element, {
+            fluid: true,
+            responsive: true,
+            controls: true,
+            autoplay: false,
+            preload: 'metadata',
+            playbackRates: [0.5, 0.75, 1, 1.25, 1.5, 2],
+            controlBar: { volumePanel: { inline: false } }
+          });
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
